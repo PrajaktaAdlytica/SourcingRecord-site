@@ -123,5 +123,10 @@
     "route": "/404",
     "id": "not-found",
     "hero": "Missing index"
+  },
+  {
+    "route": "/team/",
+    "id": "team",
+    "hero": "Meet the SourcingRecord team"
   }
 ]

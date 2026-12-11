@@ -100,3 +100,7 @@
 @media (hover: hover) {
   .team-sourcingrecord .portfolio-team-profile:hover { background-color: #e3ebe1; }
 }
+
+.portfolio-team h1 { color: var(--team-ink); margin: .25em 0 .2em; font-family: var(--team-serif, inherit); font-weight: 500; font-size: clamp(2.25rem, 5vw, 4.65rem); line-height: 1; letter-spacing: -.035em; }
+.portfolio-team .portfolio-team-page-link { margin-top: 1.25rem; }
+.portfolio-team-page-link a { color: var(--team-accent); text-decoration: underline; text-underline-offset: .2em; }

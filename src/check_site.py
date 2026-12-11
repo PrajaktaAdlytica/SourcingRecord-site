@@ -39,7 +39,7 @@ for p in D.rglob('*.svg'):
 for name in ['site.js','demo.js','demo-engine.js']:
  s=(D/'assets'/name).read_text()
  if re.search(r'\b(fetch|XMLHttpRequest|sendBeacon|localStorage|sessionStorage)\b',s):errors.append([name,'unexpected-transmission-or-persistence-api'])
-assert len(summary)==25
+assert len(summary)==26 and any(row["route"]=="/team" for row in summary)
 assert not errors,errors
 (R/'src/route-verification.json').write_text(json.dumps({'routes':summary,'errors':errors,'transmission':'No networking or browser persistence APIs in application JS','forms':'Local-only preview; no pilot_request/consent_submit acknowledgement event emitted','status':'passed'},indent=2))
-print(f'25/25 pages: local links, anchors, one H1, descriptions, unique IDs and SVG parsing passed. No network/persistence APIs in application JS.')
+print(f'{len(summary)}/{len(summary)} pages: local links, anchors, one H1, descriptions, unique IDs and SVG parsing passed. No network/persistence APIs in application JS.')
